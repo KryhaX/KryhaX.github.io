@@ -393,6 +393,7 @@
             align-items: center;
             gap: .5rem;
             transition: .3s;
+            position: relative;
         }
 
         .link:hover {
@@ -480,10 +481,10 @@
         .cv-card {
             background: var(--bg-card);
             border-radius: 15px;
-            padding: 2rem;
+            padding: 2.5rem;
             border: 1px solid rgba(168,85,247,.2);
             text-align: center;
-            min-width: 250px;
+            min-width: 280px;
             transition: .3s;
         }
 
@@ -491,6 +492,16 @@
             border-color: var(--purple);
             box-shadow: 0 0 40px rgba(168,85,247,.3);
             transform: scale(1.05);
+        }
+
+        .cv-card h3 {
+            color: var(--purple-light);
+            margin-bottom: .75rem;
+        }
+
+        .cv-card p {
+            color: var(--text-dim);
+            margin-bottom: 1.5rem;
         }
 
         .cv-icon {
@@ -648,11 +659,13 @@
                         <li>Provided L1/L2 helpdesk support, diagnosing and resolving ongoing hardware, network, and application incidents.</li>
                         <li>Managed identity and access (IAM) within Active Directory, including user account creation and group management.</li>
                         <li>Configured workstations and mobile devices, effectively integrating endpoints into the corporate network.</li>
+                        <li>Maintained IT hardware lifecycle, executed data archiving processes, and generated technical summary documentation.</li>
                     </ul>
                     <ul class="pl hidden">
                         <li>Wsparcie helpdesk L1/L2, diagnozowanie i rozwiązywanie bieżących incydentów sprzętowych, sieciowych i aplikacyjnych.</li>
                         <li>Zarządzanie tożsamością i dostępem (IAM) w Active Directory, w tym zarządzanie kontami i grupami.</li>
                         <li>Konfiguracja stacji roboczych i urządzeń mobilnych, integracja urządzeń końcowych z siecią korporacyjną.</li>
+                        <li>Zarządzanie cyklem życia sprzętu IT, archiwizacja danych oraz tworzenie dokumentacji technicznej.</li>
                     </ul>
                 </div>
 
@@ -676,6 +689,28 @@
                         <li>Wykonywanie wdrożeń patchów i buildów przez Jenkins oraz testów dymnych po wdrożeniach.</li>
                     </ul>
                 </div>
+
+                <div class="timeline-item">
+                    <div class="date">01.2021 - 03.2021</div>
+                    <div class="job-title">
+                        <span class="en">Software Engineering Intern</span>
+                        <span class="pl hidden">Praktykant Software Engineering</span>
+                    </div>
+                    <div class="company">Kamil Płatek</div>
+                    <ul class="en">
+                        <li>Supported the maintenance and development of a large-scale B2B e-commerce platform for the US market during technical school vocational training.</li>
+                        <li>Gained hands-on experience in a commercial production environment, learning software design patterns and troubleshooting with Laravel and React.js.</li>
+                        <li>Adopted professional IT workflows and SDLC standards, utilizing the Atlassian ecosystem (Jira, Confluence) for task management.</li>
+                        <li>Worked under the direct supervision of a Team Lead Full Stack Developer, developing analytical problem-solving skills and business logic comprehension.</li>
+                    </ul>
+                    <ul class="pl hidden">
+                        <li>Wsparcie utrzymania i rozwoju dużej platformy B2B e-commerce na rynek amerykański w ramach praktyk zawodowych w technikum.</li>
+                        <li>Zdobycie praktycznego doświadczenia w komercyjnym środowisku produkcyjnym przy użyciu Laravel i React.js.</li>
+                        <li>Praca w standardach SDLC z wykorzystaniem ekosystemu Atlassian (Jira, Confluence) do zarządzania zadaniami.</li>
+                        <li>Współpraca pod bezpośrednim nadzorem Team Lead Full Stack Developera przy analizie logiki biznesowej i rozwiązywaniu problemów.</li>
+                    </ul>
+                </div>
+
             </div>
         </div>
     </section>
@@ -748,16 +783,23 @@
                 <span class="pl hidden">Certyfikaty i Szkolenia</span>
             </h2>
             <div class="grid">
+
+                <div class="card">
+                    <div class="cert-icon">☁️</div>
+                    <div class="cert-title">AWS Certified CloudOps Associate</div>
+                    <div class="cert-issuer">Amazon Web Services (AWS)</div>
+                    <div class="cert-date">2026</div>
+                </div>
                 
                 <div class="card">
                     <div class="cert-icon">☁️</div>
                     <div class="cert-title">AWS Certified Cloud Practitioner</div>
                     <div class="cert-issuer">Amazon Web Services (AWS)</div>
-                    <div class="cert-date">Expires Dec 2026</div>
+                    <div class="cert-date">Certified</div>
                 </div>
                 
                 <div class="card">
-                    <div class="cert-icon">☁️</div>
+                    <div class="cert-icon">🌐</div>
                     <div class="cert-title">Aviatrix Certified Engineer (ACE)</div>
                     <div class="cert-issuer">Aviatrix (Basic, Operational, Professional)</div>
                     <div class="cert-date">2026</div>
@@ -795,7 +837,7 @@
         </div>
     </section>
 
- <section id="cv-download">
+    <section id="cv-download">
         <div class="container">
             <h2 class="section-title">
                 <span class="en">Download CV</span>
@@ -810,7 +852,7 @@
                     </h3>
                     <p class="en">English version - Cloud & DevOps focused</p>
                     <p class="pl hidden">Wersja angielska - skupiona na chmurze i DevOps</p>
-                    <a href="KW_DevOps_CV (1).pdf" target="_blank">
+                    <a href="KW_DevOps_CV.pdf" class="btn btn-primary" target="_blank">
                         <i class="fas fa-download"></i> <span class="en">Download</span><span class="pl hidden">Pobierz</span>
                     </a>
                 </div>
